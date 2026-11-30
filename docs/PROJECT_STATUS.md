@@ -1,15 +1,17 @@
-Fresenius Error Knowledge Base
-Completed
-OCR Engine
-OCR Fix Dictionary
-ICC Troubleshooting Collection
-ICC Master Database
-OCR ↔ ICC Matching
-Error Master Database
-In Progress
-Field Experience Database
-Planned
-Web UI
-Mobile Upload
-FSE Case Registration
-Search Portal
+# Project Status
+
+## 완료
+- OCR Engine
+- OCR Fix
+- ICC Collection
+- ICC Master
+- Error Master
+- OCR ↔ ICC Matching
+
+## 진행중
+- Error Knowledge Base
+
+## 예정
+- Field Experience 등록
+- Web UI
+- 모바일 업로드
