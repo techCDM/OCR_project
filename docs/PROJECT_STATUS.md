@@ -1,17 +1,31 @@
-# Project Status
+# OCR Project Status
 
-## 완료
+## Current State
+
+### Completed
 - OCR Engine
 - OCR Fix
 - ICC Collection
 - ICC Master
-- Error Master
 - OCR ↔ ICC Matching
+- Error Master
+- Streamlit UI
 
-## 진행중
-- Error Knowledge Base
+### Current Data
+- error_memory.json
+- icc_master.json
+- error_master.json
 
-## 예정
-- Field Experience 등록
-- Web UI
-- 모바일 업로드
+### In Progress
+- OCR Multi Select UI
+- Field Experience Database
+
+### Next Step
+- Photo Upload
+- Multi Error Code Selection
+- Like System
+- OneDrive Excel Integration
+
+### Long Term
+- HTML UI
+- SharePoint Integration
