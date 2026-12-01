@@ -1,31 +1,20 @@
-# OCR Project Status
+# Current Status
 
-## Current State
+## Complete
 
-### Completed
-- OCR Engine
-- OCR Fix
+- OCR
 - ICC Collection
 - ICC Master
-- OCR ↔ ICC Matching
 - Error Master
 - Streamlit UI
 
-### Current Data
-- error_memory.json
-- icc_master.json
-- error_master.json
+## In Progress
 
-### In Progress
-- OCR Multi Select UI
+- OCR Multi Selection UI
 - Field Experience Database
 
-### Next Step
-- Photo Upload
-- Multi Error Code Selection
-- Like System
-- OneDrive Excel Integration
+## Next
 
-### Long Term
-- HTML UI
-- SharePoint Integration
+- Like System
+- OneDrive Integration
+- Multi Error Selection
