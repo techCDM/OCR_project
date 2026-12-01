@@ -1,21 +1,19 @@
-# Fresenius-Error-KB
-Error Knowledge Base
+# Fresenius Error Knowledge Base
 
+## Features
 
-프로젝트 목적
+- OCR Error Memory Parsing
+- ICC Automatic Collection
+- OCR ↔ ICC Matching
+- Error Master Generation
+- Streamlit UI
 
-5008 / 6008 Error Knowledge Base
+## Run
 
-구성
+streamlit run src/app.py
 
-OCR
-ICC
-Field Experience
+## Main Files
 
-현재진행률
-
-OCR ✅
-ICC ✅
-Matching ✅
-Field Experience 🔄
-Web UI 예정
+output/error_master.json
+output/field_experience.json
+output/icc_master.json
